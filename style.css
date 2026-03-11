@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    background-color: rgb(255, 216, 159);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body.time-triggered h1,
+body.time-triggered p {
+    font-family: "standard-galactic", Arial, sans-serif;
+}
+
+.top-bar {
+    width: 100%;
+    height: 150px;
+    background-color: rgb(255, 216, 159);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container-2 {
+    position: relative;
+    width: 50vw;
+    height: 32vw;
+    max-width: 400px;
+    max-height: 200px;
+    transform: scale(0.8);
+}
+
+#number{
+    position: absolute;
+    top: 25%;
+    left: 30%;
+}
+
+#square-1 {
+    left: 15%;
+    top: 10%;
+}
+
+#square-2 {
+    left: 56%;
+    top: 55%;
+}
+
+#rectangle-1 {
+    left: 15%;
+    top: 10%;
+}
+
+#rectangle-2 {
+    left: 27%;
+    top: 75%;
+}
+
+#dot-1 {
+   top: 10%;
+    left: 56%;
+}
+
+#dot-2 {
+     top: 74%;
+     left: 15%;
+}
+
+.dot {
+    width: 6%;
+    height: 12%;
+    background-color: rgb(63, 27, 97);
+    position: absolute;
+}
+
+.square {
+    width: 6%;
+    height: 30%;
+    background-color: rgb(63, 27, 97);
+    position: absolute;
+}
+
+.rectangle {
+    width: 35%;
+    height: 10%;
+    background-color: rgb(63, 27, 97);
+    position: absolute;
+}
+
+
+.container {
+    width: 800px;
+    background-color: rgb(255, 216, 159);
+    padding: 2em;
+    box-sizing: border-box;
+}
+
+
+@font-face {
+    font-family: "standard-galactic";
+    src: url("assets/standard-galactic-alphabet-unpixelated.otf/standard-galactic-alphabet-unpixelated.otf");
+}
+
+h1 {
+  font-family: "UnifrakturMaguntia", cursive;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif; 
+    font-size: 14px;
+}
+
+#timeGif {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 9999;
+}
+
+body.time-triggered #timeGif {
+    display: block;
+}
+
+@media (max-width: 800px) {
+    .container-2 {
+        transform: scale(0.6);
+    }
+}
+
+@media (max-width: 500px) {
+    .container-2 {
+        transform: scale(0.45);
+    }
+}
